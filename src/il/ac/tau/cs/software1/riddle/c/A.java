@@ -6,7 +6,7 @@ package il.ac.tau.cs.software1.riddle.c;
  */
 public class A {
 
-    private static int k = 1;
+    private int k = 1;
     private static int l;
 
     public A(int l) {
@@ -51,7 +51,7 @@ public class A {
         return k;
     }
 
-    private static int getForth() {
+    public static int getForth() {
         System.out.println("007");
         return getForth(0);
     }
