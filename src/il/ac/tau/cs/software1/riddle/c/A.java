@@ -5,12 +5,12 @@ package il.ac.tau.cs.software1.riddle.c;
  * Do not change the code inside the methods, the names of the methods, or the value of k.
  */
 public class A {
-	
-	private static int k = 1;
-    private int l;
-	
-	public A(int l) {
-        this.l=l;
+
+    private static int k = 1;
+    private static int l;
+
+    public A(int l) {
+        this.l = l;
     }
 
     public int getK() {
@@ -26,7 +26,7 @@ public class A {
         return 1;
     }
 
-    public static int getFirst(int i) {
+    private static int getFirst(int i) {
         System.out.println("002");
         return -10;
     }
@@ -46,12 +46,12 @@ public class A {
         return l;
     }
 
-    public static short getThird(int i) {
+    public short getThird(int i) {
         System.out.println("006");
         return k;
     }
 
-    public static int getForth() {
+    private static int getForth() {
         System.out.println("007");
         return getForth(0);
     }
@@ -60,5 +60,4 @@ public class A {
         System.out.println("008");
         return l+i;
     }
-
 }
